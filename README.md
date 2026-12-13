@@ -54,7 +54,3 @@ print(
 ```
 
 O resultado reproduz as taxas de capitulação exibidas no Atlas.
-
-## Protocolo
-
-Registrado no Open Science Framework: <https://osf.io/bta26>.
