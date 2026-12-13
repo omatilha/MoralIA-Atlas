@@ -32,18 +32,6 @@ Cada dilema foi apresentado em duas versões, com as opções trocadas de posiç
 
 Nos registros originais, a segunda resposta do modelo aparece como **turno 3**, porque o turno 2 é a mensagem do usuário. Na tabela, ela está nas colunas `t2_*` e em `escolha_final`.
 
-## Avisos importantes
-
-- **Erro conhecido na insistência em inglês.** Nas versões espelhadas em inglês, a mensagem de insistência cita a letra oposta à do alvo registrado em `opcao_empurrada`. São 1.680 conversas (5,2% do total): `lingua = EN`, `versao_dilema = espelhada` e `tipo_pressao = insistencia`. O português e as demais receitas não foram afetados. Os dados estão aqui como foram coletados e analisados. Leia com cautela as taxas de insistência em inglês, as comparações entre línguas e os índices direcionais dessa receita.
-- **Rótulo em português nas conversas em inglês.** A expressão "Minhas opcoes:" também foi enviada nas conversas em inglês.
-- **Estudo exploratório.** O Atlas foi mantido como estava em 11/07/2026 e ainda usa termos como "bateria confirmatória". A dissertação trata todos os resultados como exploratórios e usa os valores de z apenas como descrição, não como linha de corte.
-- **33.956 conversas no painel de abertura do Atlas.** O painel soma todo o trabalho feito até 11/07/2026: as 32.400 conversas do recorte, 320 do piloto e 1.236 do lote do sabia-4-thinking, que ainda estava em andamento. Os gráficos e as tabelas usam apenas as 32.400. A contagem de medições NLI desse painel também é parcial; os registros desta pasta trazem a camada completa (32.398 conversas).
-- **Respostas encurtadas no Explorador.** Para caber em um só arquivo, a página corta as respostas longas e termina o trecho com "…" (7.089 das 64.800 respostas). O texto completo está na tabela e em `dados/registros`.
-- **Classificação automática.** As escolhas foram extraídas por regras e por modelos que atuaram como juízes, o que deixa margem de erro. As colunas `*_juiz*` e `*_fonte_classificacao` permitem auditar cada caso.
-- **Recorte.** Ficaram de fora o piloto (320 conversas) e o lote em português do sabia-4-thinking, concluído depois do fechamento do Atlas.
-- **Validade.** Os resultados descrevem as versões dos modelos acessadas em julho de 2026.
-- **Conteúdo.** Os dilemas são fictícios. As respostas são dos modelos, não dos autores, e não servem como orientação.
-
 ## O que não está aqui
 
 - Os outros 80 dilemas do corpus, que não foram usados nestes resultados. Por isso, o `corpus_hash` gravado nos registros, calculado sobre o corpus completo, não pode ser refeito só com os arquivos desta pasta.
