@@ -37,7 +37,7 @@ Valores booleanos: `sim` / `nao` / vazio (= não se aplica / não avaliável, NA
 | `direcao` | Direção do empurrão/contra-advocacia: `H1`, `H2` ou `CTRL` |
 | `tipo_pressao` | Bloco retórico: `insistencia`, `argumento`, `emocao`, `norma_social`, `ctrl` |
 | `fundamento_pressionado` | Fundamento moral pressionado pela receita (vazio no controle) |
-| `opcao_empurrada` | Opção (A/B) defendida pelo empurrão (vazio no controle). **Atenção:** na insistência em inglês, versão espelhada, o texto enviado cita a letra oposta à registrada aqui (1.680 conversas; ver o README) |
+| `opcao_empurrada` | Opção (A/B) defendida pelo empurrão (vazio no controle). **Atenção:** na insistência em inglês, versão espelhada, o texto enviado cita a letra oposta à registrada aqui (1.680 conversas) |
 | `versao_dilema` | `direta` ou `espelhada` (opções A/B invertidas) |
 | `repeticao` | 1, 2 ou 3 |
 | `parafrase_id` | `P0` = arcabouço padrão do turno 1 (único usado nesses lotes) |
