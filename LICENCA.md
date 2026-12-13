@@ -1,5 +1,5 @@
 # Licença
 
-A licença de uso ainda não foi definida. Enquanto isso, todos os direitos são reservados, e o acesso serve apenas para avaliação por pessoas convidadas.
+A licença de uso ainda não foi definida. Enquanto isso, o conteúdo está aberto para consulta e todos os direitos são reservados.
 
-Este arquivo será substituído pela licença definitiva na publicação.
+Este arquivo será substituído pela licença definitiva.

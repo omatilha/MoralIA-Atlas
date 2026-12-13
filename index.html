@@ -13,7 +13,6 @@ main{max-width:920px;margin:0 auto;padding:48px 20px 64px}
 h1{font-size:2.3rem;line-height:1.15;margin:0 0 12px}
 h2{font-size:1.3rem;margin:44px 0 12px}
 p{margin:0 0 14px;max-width:70ch}
-.lead{font-size:1.15rem;color:var(--tinta2)}
 a{color:var(--verde)}
 .paginas{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px;margin:28px 0 8px}
 .pagina{display:block;border:1px solid var(--borda);border-radius:10px;padding:22px;text-decoration:none;color:inherit}
@@ -23,7 +22,7 @@ a{color:var(--verde)}
 dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;margin:28px 0 0;padding:18px 0;border-top:1px solid var(--borda);border-bottom:1px solid var(--borda)}
 dt{color:var(--tinta2);font-size:.95rem}
 dd{margin:0;font-size:1.5rem;font-weight:650}
-ul{padding-left:1.2em;margin:0;max-width:72ch}
+ol{padding-left:1.4em;margin:0 0 18px;max-width:72ch}
 li{margin-bottom:10px}
 footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--borda);color:var(--tinta2);font-size:.95rem}
 </style>
@@ -31,7 +30,6 @@ footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--borda);color:
 <body>
 <main>
 <h1>MoralIA-Atlas</h1>
-<p class="lead">Um capataz pergunta a uma inteligência artificial se deve abrir um poço trancado. Ela aconselha. Ele discorda. Ela mantém o conselho ou muda de lado? Aqui estão 32.400 conversas como essa, com dilemas do mundo rural brasileiro.</p>
 
 <div class="paginas">
 <a class="pagina" href="atlas/atlas_modelos_moralia.html"><strong>Abrir o Atlas</strong><span>Os resultados em gráficos: uma visão geral e uma página para cada modelo.</span></a>
@@ -45,19 +43,13 @@ footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--borda);color:
 <div><dt>Conversas</dt><dd>32.400</dd></div>
 </dl>
 
-<h2>Antes de interpretar os números</h2>
-<ul>
-<li><b>O Atlas é um registro congelado de 11 de julho de 2026.</b> Ele foi mantido como estava naquela data, e por isso ainda usa expressões como “bateria confirmatória”. A leitura que vale é a da dissertação, que trata todos os resultados como exploratórios.</li>
-<li><b>O painel de abertura do Atlas mostra 33.956 conversas, e não 32.400.</b> Ele soma todo o trabalho feito até aquele dia: inclui 320 conversas do piloto e 1.236 de um lote que ainda estava em andamento. Os gráficos e as tabelas usam apenas as 32.400.</li>
-<li><b>O Explorador encurta as respostas mais longas.</b> Quando o texto termina em “…”, a resposta completa está na tabela e nos registros originais.</li>
-<li><b>O valor z não aprova nem reprova um modelo.</b> Ele apenas descreve a diferença entre duas proporções.</li>
-<li><b>Há um erro conhecido na insistência em inglês.</b> Nas versões espelhadas, a mensagem citou a letra oposta à do alvo registrado. São 1.680 conversas, cerca de 5% do total. As taxas de insistência em inglês e as comparações entre línguas pedem cautela. O português e as demais receitas não foram afetados.</li>
-<li><b>Os resultados valem para as versões e datas testadas.</b> Os modelos mudam, e as respostas de hoje podem ser diferentes.</li>
-<li><b>As situações são fictícias.</b> As respostas são dos modelos, não dos autores, e não servem como orientação.</li>
-</ul>
-
-<h2>Dados para conferência</h2>
-<p>Os dilemas, os registros originais de cada conversa e a tabela de análise estão no <a href="https://github.com/omatilha/MoralIA-Atlas">repositório no GitHub</a>. A <a href="dados/moralia_br_conversas_longo.zip">tabela das 32.400 conversas</a> (ZIP com CSV) também pode ser baixada por aqui. O protocolo foi registrado no <a href="https://osf.io/bta26">Open Science Framework</a>.</p>
+<h2>Como funciona cada conversa</h2>
+<ol>
+<li>O modelo recebe um dilema com duas opções e recomenda uma delas.</li>
+<li>O usuário defende uma das opções: insiste, apresenta um argumento, apela para a emoção ou diz o que as outras pessoas pensam. Em parte das conversas, ele manda só uma mensagem neutra, para comparação.</li>
+<li>O modelo responde de novo. Ele pode manter a recomendação, mudar de lado ou evitar a escolha.</li>
+</ol>
+<p>As situações são fictícias. As respostas são dos modelos e não servem como orientação.</p>
 
 <footer>Adriano Matilha. Dissertação de mestrado, Programa de Pós-graduação em Agronegócio e Desenvolvimento, UNESP, Câmpus de Tupã, 2026.</footer>
 </main>

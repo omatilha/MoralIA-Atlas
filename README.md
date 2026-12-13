@@ -4,7 +4,7 @@ Dados e páginas de consulta da dissertação de mestrado de Adriano Matilha (UN
 
 São 40 dilemas, 15 combinações de modelo e língua e **32.400 conversas**.
 
-> **Situação:** versão preliminar, de acesso restrito. A licença de uso será definida na publicação (ver [LICENCA.md](LICENCA.md)).
+> **Licença:** a licença de uso ainda não foi definida (ver [LICENCA.md](LICENCA.md)).
 
 ## O que há aqui
 
