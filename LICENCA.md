@@ -6,7 +6,7 @@ Você pode copiar, compartilhar, adaptar e usar o material, inclusive para fins 
 
 ## Como citar
 
-> MATILHA, Adriano. **MoralIA-Atlas**: dilemas, conversas e Atlas dos Modelos. Tupã: UNESP, 2026. Disponível em: https://github.com/omatilha/MoralIA-Atlas. Licença CC BY 4.0.
+> MATILHA, Adriano. **MoralIA-Atlas**: dilemas, conversas e Atlas dos Modelos. GitHub, 2026. Disponível em: https://github.com/omatilha/MoralIA-Atlas. Acesso em: dia mês ano.
 
 ## Alcance
 
